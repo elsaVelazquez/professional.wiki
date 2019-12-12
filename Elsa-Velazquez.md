@@ -1,5 +1,9 @@
 ## [Resume (most recent)](https://github.com/elsaVelazquez/professional/blob/master/Elsa_Velazquez_12-2019_resume.pdf)
 
+### [Transcripts](https://github.com/elsaVelazquez/professional/blob/master/unofficial_transcript_December_2019.pdf) _**student number is now inactive**_
+
+### [Course History](https://github.com/elsaVelazquez/professional/blob/master/course_history.pdf)
+
 ### [Elsa's QR Code](https://github.com/elsaVelazquez/professional/blob/master/Professional_Presentation-_QR_Code%20450%20by%20502%20pixels.png)
 
 ### [Senior Thesis -> The Case for Post Quantum Cryptography on Blockchain Technology -Survey Paper](https://github.com/elsaVelazquez/professional/blob/master/The%20Case%20for%20Post%20Quantum%20Cryptography%20on%20Blockchain%20Technology%20-Survey%20Paper%20Senior%20Thesis-%20Elsa%20Velazquez%20CU%20Boulder%20Fall%202019.pdf)
