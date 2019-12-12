@@ -2,6 +2,8 @@
 
 ### [Transcripts](https://github.com/elsaVelazquez/professional/blob/master/unofficial_transcript_December_2019.pdf) _**student number is now inactive_
 
+### [Collaborations/ Projects](https://github.com/elsaVelazquez?tab=stars)
+
 ### [Course History 1](https://github.com/elsaVelazquez/professional/blob/master/course_history.pdf)
 ### [Course History 2](https://github.com/elsaVelazquez/professional/blob/master/My%20Course%20History-2.pdf) _**school website is not printing correctly_
 
