@@ -1,8 +1,9 @@
-## [Resume (most recent)](https://github.com/elsaVelazquez/professional/blob/master/Elsa_Velazquez_12-2019_resume.pdf)
+### [Resume (most recent)](https://github.com/elsaVelazquez/professional/blob/master/Elsa_Velazquez_12-2019_resume.pdf)
 
-### [Transcripts](https://github.com/elsaVelazquez/professional/blob/master/unofficial_transcript_December_2019.pdf) _**student number is now inactive**_
+### [Transcripts](https://github.com/elsaVelazquez/professional/blob/master/unofficial_transcript_December_2019.pdf) _**student number is now inactive_
 
-### [Course History](https://github.com/elsaVelazquez/professional/blob/master/course_history.pdf)
+### [Course History 1](https://github.com/elsaVelazquez/professional/blob/master/course_history.pdf)
+### [Course History 2](https://github.com/elsaVelazquez/professional/blob/master/My%20Course%20History-2.pdf) _**school website is not printing correctly_
 
 ### [Elsa's QR Code](https://github.com/elsaVelazquez/professional/blob/master/Professional_Presentation-_QR_Code%20450%20by%20502%20pixels.png)
 
